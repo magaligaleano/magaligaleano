@@ -7,12 +7,12 @@ I'm a fullStack developer...
 
 
 ## 🛠 Skills
-HTML, CSS, JavaScript, Node.js, Bootstrap, TypeScript, Python, Java, Angular, MySQL, SpringBoot....
+JavaScript, Node.js, TypeScript, Python, Golang, Java, Angular, MySQL, MongoDB, SpringBoot....
 
 
 
 
-🧠 I'm currently learning... C# , Mongodb, .Net
+🧠 I'm currently learning... C# , .Net, Azure
 
 📫 How to reach me... magali.galeano10@outlook.com
 
